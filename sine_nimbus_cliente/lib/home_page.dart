@@ -1,5 +1,5 @@
 // Instalar librerías necesarias
-// ignore_for_file: library_private_types_in_public_api, must_be_immutable
+// ignore_for_file: library_private_types_in_public_api, must_be_immutable, use_build_context_synchronously
 import 'package:flutter/material.dart';
 import 'package:flutter_dialogs/flutter_dialogs.dart';
 import 'package:convex_bottom_bar/convex_bottom_bar.dart';
@@ -172,7 +172,6 @@ class _MainMenuPageState extends State<MainMenuPage> {
       _showNovedadesAlert();
     } else if (value == 'SALIR') {
       await _deleteToken();
-      // ignore: use_build_context_synchronously
       Navigator.pushReplacement(
         context,
         MaterialPageRoute(builder: (context) => const LoginPage()),
